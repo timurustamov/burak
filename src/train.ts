@@ -32,6 +32,20 @@ console.log( getSquareNumbers([ 1,2,3 ]) );
 
 
 
+const raqamRoyxat = [1,2,3];
+
+console.log(raqamRoyxat)
+
+console.log( raqamRoyxat[0]  )
+
+
+
+
+
+
+
+
+
 /*
 const ism : string = "Timur";
 console.log(ism)
@@ -70,4 +84,4 @@ console.log( reverseSentence(" We LIKE coding ")   )
 
 
 
-
+
