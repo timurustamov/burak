@@ -1,6 +1,7 @@
 import express from "express";
 import path from "path";
 import router from "./router";
+import routerAdmin from "./routerAdmin";
 
 /** 1-ENTRANCE **/
 const app = express();
@@ -16,7 +17,8 @@ app.set("view engine", "ejs");
 
 /** 4-ROUTERS **/
 
-app.use("/", router );
+app.use("/admin", routerAdmin ); // Buni Biz "Adminka" loyihasi uchun ishlatamiz, Va bu Loyiha Traditional Frontend Development uslubida, BSSR usulda ya'ni Backendda Frontendni qurish uslubida quriladi, EJS dan Foydlanamiz
+app.use("/", router );  //  Buni Biz Umumiy "Burak" loyihamiz uchun ishlatamiz va Bu Loyiha "SPA" uslubda (Single Page Application) uslubda "React" dan Foydalangan Holda quriladi.
 
 
 
