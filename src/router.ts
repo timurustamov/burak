@@ -1,19 +1,20 @@
-import  express, {Request, Response}  from "express";
+
+
+import  express from "express";
 const router = express.Router();
+import memberController from "./controllers/member.controller";
 
-router.get("/", (req: Request, res: Response)=>{
-  res.send("Home Page");
-}  )
 
-router.get("/Login", (req: Request, res: Response)=>{
-  res.send("Login page");
-})
+router.get("/", memberController.goHome );
 
-router.get("/SignUp", (req: Request, res: Response)=>{
-  res.send("Sign up page");
-} )
+router.get("/Login", memberController.goLogin);
+
+router.get("/SignUp", memberController.goSignUp);
+
 
 
 export default router;
+
+
 
 
