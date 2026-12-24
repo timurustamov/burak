@@ -1,5 +1,49 @@
 
 /*
+TASK N:
+
+Shunday function yozing, u string qabul qilsin va string palindrom
+ya'ni to'g'ri o'qilganda ham, orqasidan o'qilganda ham bir xil o'qiladigan 
+so'z ekanligini aniqlab boolean qiymat qaytarsin.
+
+MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
+
+*/
+
+
+// Yechim: 
+
+
+function palindromCheck(Jumla: string){
+
+  const soz = Jumla.toLowerCase();
+  const soz2 = Jumla.split("").reverse().join("").toLowerCase();
+
+  if(soz === soz2){
+    return true;
+  } else{
+    return false;
+  }
+
+
+}
+
+console.log( palindromCheck("DAd")  );
+
+console.log( palindromCheck("SOn")  );
+
+
+
+
+
+
+
+
+
+
+
+
+/*
 TASK M: 
 
 Shunday function yozing, u raqamlardan tashkil topgan array qabul
@@ -8,7 +52,7 @@ o'sha raqamni kvadratidan tashkil topgan object hosil qilib, hosil
 bo'lgan objectlarni array ichida qaytarsin.
 MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2, square: 4}, {number: 3, square: 9}];
 
-*/
+
 
 
 // Yechim:
@@ -39,7 +83,7 @@ console.log(raqamRoyxat)
 console.log( raqamRoyxat[0]  )
 
 
-
+*/
 
 
 
