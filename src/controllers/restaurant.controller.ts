@@ -14,8 +14,10 @@ const restaurantController: T = {}
 
 restaurantController.goHome = (req: Request, res: Response)=>{
   try{
-    console.log("goHome");
-    res.send("Home Page");
+    console.log("goHome Holati");
+    res.send("Home Page");   // Hozir aynan shu Ko'dni Commentga Olib qo'yilib keyin Browserda Va Postmanda tekshirilgan edi U ishlamadi, Qotib turaverdi 
+   /* Response ni Method Turlarini Ko'rib chiqaylik Ular demak: 
+   send | json | redirect | end | render    turlarga Bo'linadi. */
   } catch (err){
     console.log("Error, goHome: ", err)
   }
@@ -25,7 +27,7 @@ restaurantController.goHome = (req: Request, res: Response)=>{
 
 restaurantController.getLogin = (req: Request, res: Response)=>{
     try{
-    console.log("getLogin");
+    console.log("getLogin Holati");
     res.send("Login Page");
   } catch (err){
     console.log("Error, getLogin: ", err)
@@ -35,12 +37,35 @@ restaurantController.getLogin = (req: Request, res: Response)=>{
 
 restaurantController.getSignup = (req: Request, res: Response)=>{
   try{
-    console.log("getSignup");
+    console.log("getSignup Holati");
     res.send("Sign Up Page");
   } catch (err){
     console.log("Error, getSignup: ", err)
   }
 }
+
+
+restaurantController.processLogin = (req: Request, res: Response)=>{
+  try{
+    console.log("processLogin Holati");
+    res.send(" DONE ");
+  } catch (err){
+    console.log("Error, processLogin: ", err)
+  }
+}
+
+
+restaurantController.processSignup = (req: Request, res: Response)=>{
+  try{
+    console.log("processSignup Holati");
+    res.send(" DONE ");
+  } catch (err){
+    console.log("Error, processSignup: ", err)
+  }
+}
+
+
+
 
 
 /*
