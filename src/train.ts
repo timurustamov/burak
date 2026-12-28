@@ -1,5 +1,57 @@
 
 /* 
+TASK O:
+
+Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
+Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+
+MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+
+Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
+Qolganlari nested bo'lib yoki type'lari number emas.  
+*/
+
+// Yechim :  
+
+
+function calculateSumOfNumbers(Jumla: any[]): number{
+  let a = 0;
+
+  for(let i = 0; i < Jumla.length; i++){
+    if( typeof Jumla[i] === "number"){
+      a = a + Jumla[i]
+    }
+  }
+
+  return a;
+
+}
+
+console.log( calculateSumOfNumbers( [10, "10", {son: 10}, true, 35] )  );
+
+
+
+
+
+
+
+
+/* API Turlari:
+1- Traditional API
+2- Rest API
+3- GraphQL API
+...
+
+*/
+
+
+
+
+
+
+
+
+/* 
 Project Standards :
 
 -Logging Standards
@@ -38,6 +90,7 @@ MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 
 // Yechim: 
 
+/*
 
 function palindromCheck(Jumla: string){
 
@@ -57,7 +110,7 @@ console.log( palindromCheck("DAd")  );
 
 console.log( palindromCheck("SOn")  );
 
-
+*/
 
 
 
