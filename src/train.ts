@@ -1,4 +1,40 @@
 
+/*
+TASK P:
+
+Parametr sifatida yagona object qabul qiladigan function yozing.
+Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
+
+*/
+
+
+// Yechim: 
+
+
+function objectToArray(Jumla: object ): any[]{
+  const entries = Object.entries(Jumla);
+  return entries;
+}
+
+console.log( objectToArray( {a: 10, b: 20, c: 30} )   );
+
+
+/* Entries => Bu Ko'd bizga ham "Keylarni" va ham "Valuelarni" 
+olib beruvchi, va Ularni, Har bir Juftlikni Array ichiga solib beruvchi,
+va yana Bu Kichik Arraylarni Katta bir tashqi Array ichiga solib beruvchi Ko'd ekan */
+
+
+
+
+
+
+
+
+
+
+
 /* 
 TASK O:
 
@@ -13,6 +49,8 @@ Qolganlari nested bo'lib yoki type'lari number emas.
 
 // Yechim :  
 
+
+/*
 
 function calculateSumOfNumbers(Jumla: any[]): number{
   let a = 0;
@@ -29,7 +67,7 @@ function calculateSumOfNumbers(Jumla: any[]): number{
 
 console.log( calculateSumOfNumbers( [10, "10", {son: 10}, true, 35] )  );
 
-
+*/
 
 
 
