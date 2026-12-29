@@ -16,6 +16,8 @@ export interface Member {
   updatedAt: Date;
 }
 
+
+
 export interface MemberInput {
   memberType?: MemberType;
   memberStatus?: MemberStatus;
@@ -27,3 +29,13 @@ export interface MemberInput {
   memberImage?: string;
   memberPoints?: number;
 }
+
+
+
+export interface LoginInput{
+  memberNick: string;
+  memberPassword: string;
+
+}
+
+

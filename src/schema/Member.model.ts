@@ -3,9 +3,6 @@ import mongoose,{Schema} from "mongoose";
 import { MemberType, MemberStatus } from "../libs/enums/member.enum";
 
 
-
-
-
 const memberSchema = new Schema(
 
 
@@ -37,7 +34,7 @@ const memberSchema = new Schema(
 
     memberPassword:{
       type: String,
-      select: false,
+      select: false, // Nimaga  aynan shu "Select False" ishlamayaptiyu qolgan Talab qilingan qoidalar, Telfon raqam Unique bo'lishi Va Ism Unique bo'lishi ishlayapti, Bu Sign Up holatida ? 
       required: true
 
     },
