@@ -1,4 +1,39 @@
 
+/* TASK Q:
+
+Shunday function yozing, u 2 ta parametrga ega bo'lib
+birinchisi object, ikkinchisi string bo'lsin.
+Agar qabul qilinayotgan ikkinchi string, objectning
+biror bir propertysiga mos kelsa, 'true', aks holda mos
+kelmasa 'false' qaytarsin.
+
+MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+Ushbu misolda, 'model' string, objectning propertysiga mos 
+kelganligi uchun 'true' natijani qaytarmoqda */
+
+
+// Yechim: 
+
+
+function hasProperty( objSelf: object, objPrpty: string ): boolean{
+  const keys = Object.keys(objSelf);
+  const javob = keys.includes(objPrpty);
+  return javob;
+
+}
+
+
+console.log(  hasProperty( { name: "BMW", model: "M3" }, "model" )   );
+
+
+
+
+
+
+
+
+
+
 /*
 TASK P:
 
@@ -12,14 +47,14 @@ MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 // Yechim: 
 
-
+/*
 function objectToArray(Jumla: object ): any[]{
   const entries = Object.entries(Jumla);
   return entries;
 }
 
 console.log( objectToArray( {a: 10, b: 20, c: 30} )   );
-
+*/
 
 /* Entries => Bu Ko'd bizga ham "Keylarni" va ham "Valuelarni" 
 olib beruvchi, va Ularni, Har bir Juftlikni Array ichiga solib beruvchi,
