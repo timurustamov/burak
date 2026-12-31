@@ -7,7 +7,7 @@ import { MemberType } from "../libs/enums/member.enum";
 import { LoginInput, MemberInput } from "../libs/types/member";
 
 
-
+const memberService = new MemberService();
 const restaurantController: T = {}
 
 
@@ -24,6 +24,19 @@ restaurantController.goHome = (req: Request, res: Response)=>{
     console.log("Error, goHome: ", err)
   }
 
+}
+
+
+
+
+
+restaurantController.getSignup = (req: Request, res: Response)=>{
+  try{
+    console.log("getSignup Holati");
+    res.send("Sign Up Page");
+  } catch (err){
+    console.log("Error, getSignup: ", err)
+  }
 }
 
 
@@ -48,45 +61,6 @@ restaurantController.getLogin = (req: Request, res: Response)=>{
 
 
 
-restaurantController.getSignup = (req: Request, res: Response)=>{
-  try{
-    console.log("getSignup Holati");
-    res.send("Sign Up Page");
-  } catch (err){
-    console.log("Error, getSignup: ", err)
-  }
-}
-
-
-
-
-
-
-restaurantController.processLogin = async (req: Request, res: Response)=>{
-  try{
-    console.log("processLogin Holati");
-    console.log("body:", req.body);
-    const input: LoginInput = req.body;
-
-    const memberService = new MemberService();
-    const result = await memberService.processLogin(input);
-    
-    res.send(result);
-
-
-  } catch (err){
-    console.log("Error, processLogin: ", err);
-    res.send(err);
-  }
-
-}
-
-
-
-
- 
-
-
 
 
 restaurantController.processSignup = async (req: Request, res: Response) => {
@@ -97,7 +71,7 @@ restaurantController.processSignup = async (req: Request, res: Response) => {
     newMember.memberType = MemberType.RESTAURANT;
 
 
-    const memberService = new MemberService();
+    
     const result = await memberService.processSignup(newMember);
 
     console.log(result);
@@ -112,6 +86,56 @@ restaurantController.processSignup = async (req: Request, res: Response) => {
 
 
 };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+restaurantController.processLogin = async (req: Request, res: Response)=>{
+  try{
+    console.log("processLogin Holati");
+    console.log("body:", req.body);
+    const input: LoginInput = req.body;
+
+    
+    const result = await memberService.processLogin(input); 
+    
+    res.send(result);
+
+
+  } catch (err){
+    console.log("Error, processLogin: ", err);
+    res.send(err);
+  }
+
+}
+
+
+/* Hozir Tepada Ko'rdik Biz App.ts da json formatdagi ko'dimizni o'chirib 
+qo'ygan edik, ya'ni Json format Kela olmasin degan edik, Endi shunda Req.bodyda Bo'sh
+ narsa Kelar ekan baribir va Response Ishlayverar ekan, qanaqadir bir Xatolik bo'lmas ekan.
+ 
+ 
+ Lekin agar Service Modelni ochib ishga tushirsak, (tepadegi Holatda biz Service Modelni ishga 
+ tushirmagan edik) unaqada Yo'q Ma'lumotni Schema Model Databasedan tekshiradi, Va Nickname tekshiryatganda
+ bu Nickname o'zi Umuman yo'q bo'lganligi uchun Birinchi Holatdayoq Nickname bilan bog'liq bo'lgan Xatoni chiqarib  yuboradi. 
+ Va Response holatida aynan shu Nickname Error chiqib turadi Foydalanuvchiga.   */
+
+
+ 
+
+
+
 
 
 

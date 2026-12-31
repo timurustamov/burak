@@ -4,7 +4,11 @@ import  express from "express";
 const router = express.Router();
 import memberController from "./controllers/member.controller";
 
-//  REACT Qilinyatgan Paytda Qilinadi
+
+
+router.post("/signup", memberController.signup);
+router.post("/login", memberController.login);
+
 
 
 export default router;
